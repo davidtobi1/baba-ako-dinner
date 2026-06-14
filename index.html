@@ -627,7 +627,7 @@ const MENU = [
   },
 ];
 
-const SERVICE_CHARGE = 0.125;
+const SERVICE_CHARGE = 0.10;
 
 // ===== CONFIG =====
 // The Google Apps Script web app URL used for guest order submissions
@@ -854,7 +854,7 @@ function renderCart() {
     }).join('')}
     <div class="totals-box">
       <div class="total-row"><label>Subtotal</label><span>£${sub.toFixed(2)}</span></div>
-      <div class="total-row"><label>Service charge (12.5%)</label><span>£${sc.toFixed(2)}</span></div>
+      <div class="total-row"><label>Service charge (10%)</label><span>£${sc.toFixed(2)}</span></div>
       <div class="total-row grand"><label>Total</label><span>£${total.toFixed(2)}</span></div>
     </div>
     <button class="submit-btn" onclick="submitOrder()">✓ Submit Order</button>
